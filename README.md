@@ -17,7 +17,7 @@ Just open the link. Keyboard or mouse:\
 \- Move / attack: WASD or arrows (Q, E, Z, C = diagonals)\
 \- Skills: 1 2 3 (Tab = next target, Enter = cast)\
 \- Goblin Hop: Space, then a direction\
-\- Drink a brew: F\
+\- Drink a brew: H\
 \- Stairs: Enter\
 \- Menu: M or Esc\
 \- Talk on: Space or Enter, choices with 1-9
@@ -28,7 +28,7 @@ GOOD TO KNOW\
 \- New version out? Tap "Update available" on the title screen (or close the game and open it again).
 
 ---
-Build v0.7.0 (2026-12-18 16:36, source 4aa07cc).
+Build v0.5.3 (2026-12-26 15:53, source efd709d).
 
 (c) 2026 PGole-GH. All rights reserved. This is a private test build: please don't share the link, and don't copy,
 re-upload or reuse the game or any part of it. See [LICENSE](LICENSE).
