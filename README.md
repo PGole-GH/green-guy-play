@@ -28,7 +28,7 @@ GOOD TO KNOW\
 \- New versions load by themselves when you open the game. Already in it? Tap "Update available" on the title screen.
 
 ---
-Build v0.16.3 (2027-01-02 19:30, source 4de07e9).
+Build v0.16.4 (2027-01-02 20:00, source 046ace2).
 
 (c) 2027 PGole-GH. All rights reserved. This is a private test build: please don't share the link, and don't copy,
 re-upload or reuse the game or any part of it. See [LICENSE](LICENSE).
